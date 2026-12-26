@@ -233,8 +233,6 @@ Penggunaan algoritma regresi dan clustering diharapkan dapat memberikan pemahama
 
 ## Author
 
-**Nama:** [Nama Anda]
-
-**GitHub:** [Link Profil GitHub]
+**Nama:** [Aditia Nurwansyah]
 
 **Project:** World Happiness Report 2023
