@@ -5,5 +5,5 @@ seaborn
 jupyter
 streamlit
 plotly
-Scikit-learn: 1.8.0
-Joblib: 1.5.3
+Scikit-learn = 1.8.0
+Joblib = 1.5.3
