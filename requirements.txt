@@ -2,8 +2,8 @@ pandas
 numpy
 matplotlib
 seaborn
-scikit-learn
 jupyter
-joblib
 streamlit
 plotly
+Scikit-learn: 1.8.0
+Joblib: 1.5.3
