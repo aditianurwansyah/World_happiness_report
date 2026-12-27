@@ -44,7 +44,7 @@ FEATURE_LABELS = {
 
 st.set_page_config(
     page_title="World Happiness Analysis",
-    page_icon="🌍",
+    page_icon="WHA",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -151,7 +151,7 @@ score_df = df.dropna(subset=[COUNTRY, TARGET]).copy()
 # -----------------------------------------------------------------------------
 # Sidebar / navigasi
 # -----------------------------------------------------------------------------
-st.sidebar.title("🌍 World Happiness")
+st.sidebar.title("World Happiness")
 st.sidebar.caption("Analisis data dan prediksi skor kebahagiaan negara")
 page = st.sidebar.radio(
     "Navigasi",
@@ -172,7 +172,7 @@ st.sidebar.caption(f"Data tersedia: {len(score_df)} negara")
 # Dashboard
 # -----------------------------------------------------------------------------
 if page == "Dashboard":
-    st.title("🌍 Dashboard Kebahagiaan Dunia")
+    st.title("Dashboard Kebahagiaan Dunia")
     st.write(
         "Ringkasan skor evaluasi kehidupan (*Ladder score*) dan indikator sosial-ekonomi "
         "pada negara-negara dalam dataset World Happiness Report 2023."
@@ -251,7 +251,7 @@ if page == "Dashboard":
 # Exploratory Data Analysis
 # -----------------------------------------------------------------------------
 elif page == "Eksplorasi Data (EDA)":
-    st.title("📊 Eksplorasi Data (EDA)")
+    st.title("Eksplorasi Data (EDA)")
     st.write(
         "Gunakan bagian ini untuk memahami distribusi indikator, nilai ekstrem, "
         "serta hubungan antarvariabel sebelum menarik kesimpulan."
@@ -358,7 +358,7 @@ elif page == "Eksplorasi Data (EDA)":
 # Prediksi
 # -----------------------------------------------------------------------------
 elif page == "Prediksi Skor":
-    st.title("🧠 Prediksi Skor Kebahagiaan")
+    st.title("Prediksi Skor Kebahagiaan")
     st.write(
         "Masukkan enam indikator untuk mendapatkan estimasi Ladder score dari model "
         "Ridge Regression yang dilatih melalui notebook CRISP-DM."
@@ -440,7 +440,7 @@ elif page == "Prediksi Skor":
 # Clustering
 # -----------------------------------------------------------------------------
 elif page == "Clustering Negara":
-    st.title("🧩 Pengelompokan Profil Negara")
+    st.title("Pengelompokan Profil Negara")
     st.write(
         "K-Means mengelompokkan negara berdasarkan kemiripan enam indikator. "
         "Ladder score tidak digunakan untuk membentuk cluster; skor hanya ditambahkan "
@@ -526,7 +526,7 @@ elif page == "Clustering Negara":
 # Metodologi / penjelasan
 # -----------------------------------------------------------------------------
 else:
-    st.title("📘 Metodologi dan batasan")
+    st.title("Metodologi dan batasan")
     st.markdown(
         """
         ### Alur pengembangan
